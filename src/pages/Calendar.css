@@ -1,0 +1,58 @@
+/* src/pages/Calendar.css */
+
+.react-calendar {
+  font-family: 'Roboto', sans-serif;
+}
+
+.react-calendar__tile--active {
+  background: #2196f3 !important;
+  color: white !important;
+}
+
+.react-calendar__tile--active:enabled:hover,
+.react-calendar__tile--active:enabled:focus {
+  background: #1976d2 !important;
+}
+
+.present-day {
+  background-color: #2196f3 !important;
+  color: white !important;
+  border-radius: 8px;
+}
+
+.late-day {
+  background-color: #ff9800 !important;
+  color: white !important;
+  border-radius: 8px;
+}
+
+.absent-day {
+  background-color: #f44336 !important;
+  color: white !important;
+  border-radius: 8px;
+}
+
+.react-calendar__tile {
+  border-radius: 8px;
+  padding: 12px 6px;
+}
+
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+  background-color: #e3f2fd;
+  border-radius: 8px;
+}
+
+.react-calendar__month-view__days__day--weekend {
+  color: #f44336;
+}
+
+.react-calendar__navigation button {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.react-calendar__navigation button:enabled:hover,
+.react-calendar__navigation button:enabled:focus {
+  background-color: #e3f2fd;
+}
